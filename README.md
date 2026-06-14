@@ -14,20 +14,19 @@
 [![Ollama](https://img.shields.io/badge/Ollama-LLM-black?style=for-the-badge)](https://ollama.ai)
 [![FAISS](https://img.shields.io/badge/FAISS-Semantic_Search-blue?style=for-the-badge)](https://faiss.ai)
 
-[🚀 Features](#-features) · [📸 Screenshots](#-screenshots) · [🛠 Tech Stack](#-tech-stack) · [⚙️ Setup](#-getting-started) · [🔌 API](#-api-reference) · [📁 Structure](#-project-structure)
+[ Features](#-features) · [ Screenshots](#-screenshots) · [ Tech Stack](#-tech-stack) · [ Setup](#-getting-started) · [ API](#-api-reference) · [ Structure](#-project-structure)
 
 </div>
 
 
 ---
 
-## 🔗 Deployment
+##  Deployment
 
 | Component | Platform | URL |
 | --------- | -------- | --- |
 | **Frontend** | Vercel | [rook-frontend.vercel.app](https://rook-frontend.vercel.app/) |
 | **Backend API** | Hugging Face | [surabhibh05-rook.hf.space](https://huggingface.co/spaces/surabhibh05/rook) |
-| **Database** | **Supabase** | [supabase.com](https://supabase.com/) |
 
 ---
 
@@ -233,7 +232,7 @@ BOOK_RECOMMENDER/                    ← Project Root
 │       ├── main.jsx
 │       └── index.html
 │
-├── .env                             # 🔒 Secret keys — NEVER commit
+├── .env                             #  Secret keys — NEVER commit
 ├── .gitignore
 ├── requirements.txt
 └── README.md
@@ -509,7 +508,7 @@ Supports **SQLite** (development) and **PostgreSQL** (production) — change `DA
 
 ---
 
-## 📄 License
+##  License
 
 This project is licensed under the MIT License.
 
